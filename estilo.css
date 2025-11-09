@@ -1,0 +1,33 @@
+body {
+  font-family: 'Cinzel', serif;
+  background: url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiclmz8vYaCWD7ThTqx7svJ7F9EhUJUneYk7A1-9YAHXX5U7990p3s2YroV7zlHFuoLw-G9V0tseLLQKSNAUeGVHkgNZiA5JKp98I-LegPDA_ETh5sClaKCBgfxIhQutjiL-ir8V5lQw45W/s1600/dungeons_and_dragons_by_axlsalles-d5w2iun.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: #fdf6e3;
+  padding: 2em;
+  max-width: 800px;
+  margin: auto;
+  animation: fadeIn 1s ease-in;
+}
+
+h1, h2, h3 {
+  text-align: center;
+  color: #ffd700;
+  text-shadow: 2px 2px #000;
+  font-family: 'MedievalSharp', cursive;
+}
+
+.boton, button {
+  background: #8b0000;
+  color: #fff;
+  padding: 0.8em 1.6em;
+  border: 2px solid #ffd700;
+  border-radius: 12px;
+  font-size: 1.1em;
+  box-shadow: 0 0 10px #000;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.boton:hover, button:hover {
+  background: #a52a2a;
+  transform: scale(1.05);
+}

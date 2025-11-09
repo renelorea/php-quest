@@ -1,0 +1,202 @@
+[
+  {
+    "reino": "Castillo de las Variables",
+    "titulo": "El Eco de la Ambigüedad",
+    "pregunta": "¿Cuál de las siguientes instrucciones permite verificar si una variable ha sido definida y no es null?",
+    "opciones": { "a": "isset()", "b": "defined()", "c": "check()", "d": "exists()" },
+    "respuesta": "a"
+  },
+  {
+    "reino": "Castillo de las Variables",
+    "titulo": "El Guardián del Tipo",
+    "pregunta": "¿Qué operador se utiliza para comparar valor y tipo en PHP?",
+    "opciones": { "a": "==", "b": "=", "c": "===", "d": "!=" },
+    "respuesta": "c"
+  },
+  {
+    "reino": "Castillo de las Variables",
+    "titulo": "La Piedra de la Concatenación",
+    "pregunta": "¿Cuál es el resultado de echo 5 . \"5\";",
+    "opciones": { "a": "10", "b": "55", "c": "Error", "d": "“5 5”" },
+    "respuesta": "b"
+  },
+  {
+    "reino": "Castillo de las Variables",
+    "titulo": "El Oráculo del Cero",
+    "pregunta": "¿Cuál es el resultado de var_dump(\"0\" == 0);",
+    "opciones": { "a": "bool(false)", "b": "bool(true)", "c": "int(0)", "d": "string(\"0\")" },
+    "respuesta": "b"
+  },
+  {
+    "reino": "Castillo de las Variables",
+    "titulo": "El Espejo del Valor",
+    "pregunta": "$a = 5; $b = \"5\"; echo $a === $b;",
+    "opciones": { "a": "true", "b": "false", "c": "5", "d": "Error" },
+    "respuesta": "b"
+  },
+  {
+    "reino": "Laboratorio de Formularios",
+    "titulo": "El Alquimista del GET",
+    "pregunta": "¿Qué superglobal se utiliza para acceder a los datos enviados mediante el método GET?",
+    "opciones": { "a": "$_POST", "b": "$_DATA", "c": "$_GET", "d": "$_FORM" },
+    "respuesta": "c"
+  },
+  {
+    "reino": "Laboratorio de Formularios",
+    "titulo": "El Frasco del POST",
+    "pregunta": "¿Qué superglobal se utiliza para acceder a datos enviados por el método POST?",
+    "opciones": { "a": "$_GET", "b": "$_POST", "c": "$_REQUEST", "d": "$_DATA" },
+    "respuesta": "b"
+  },
+  {
+    "reino": "Laboratorio de Formularios",
+    "titulo": "El Hechizo de Protección",
+    "pregunta": "¿Qué función se utiliza para proteger contra ataques XSS en formularios?",
+    "opciones": { "a": "htmlentities()", "b": "htmlspecialchars()", "c": "escape()", "d": "secure_input()" },
+    "respuesta": "b"
+  },
+  {
+    "reino": "Laboratorio de Formularios",
+    "titulo": "El Elixir de Escape",
+    "pregunta": "¿Cuál es el propósito de mysqli_real_escape_string()?",
+    "opciones": { "a": "Ejecutar una consulta", "b": "Conectar a la base de datos", "c": "Escapar caracteres peligrosos", "d": "Crear una tabla" },
+    "respuesta": "c"
+  },
+  {
+    "reino": "Laboratorio de Formularios",
+    "titulo": "El Portal de la Tipificación",
+    "pregunta": "¿Qué significa que PHP sea un lenguaje débilmente tipado?",
+    "opciones": { "a": "No requiere declarar el tipo de dato", "b": "No permite conversiones de tipo", "c": "Solo funciona con variables numéricas", "d": "No puede manejar objetos" },
+    "respuesta": "a"
+  },
+  {
+    "reino": "Bosque de la Lógica",
+    "titulo": "El Ciclo Infinito",
+    "pregunta": "¿Qué estructura permite ejecutar un bloque de código varias veces mientras se cumpla una condición?",
+    "opciones": { "a": "if", "b": "foreach", "c": "while", "d": "switch" },
+    "respuesta": "c"
+  },
+  {
+    "reino": "Bosque de la Lógica",
+    "titulo": "El Árbol de la Condición",
+    "pregunta": "$x = 10; if ($x > 5 && $x < 15) { echo \"Sí\"; }",
+    "opciones": { "a": "Sí", "b": "No", "c": "Error", "d": "Nada" },
+    "respuesta": "a"
+  },
+  {
+    "reino": "Bosque de la Lógica",
+    "titulo": "La Trampa del Asignador",
+    "pregunta": "$rol = \"admin\"; if ($rol = \"admin\") { echo \"Acceso permitido\"; }",
+    "opciones": { "a": "Acceso permitido", "b": "Error", "c": "Nada", "d": "Acceso denegado" },
+    "respuesta": "a"
+  },
+  {
+    "reino": "Bosque de la Lógica",
+    "titulo": "El Oráculo de la Verdad",
+    "pregunta": "¿Cuál es el resultado de la siguiente condición: if (\"0\")?",
+    "opciones": { "a": "Verdadero", "b": "Falso", "c": "Error", "d": "Null" },
+    "respuesta": "a"
+  },
+  {
+    "reino": "Bosque de la Lógica",
+    "titulo": "El Laberinto de la Comparación",
+    "pregunta": "¿Cuál es el resultado de var_dump(\"10\" == 10);",
+    "opciones": { "a": "bool(true)", "b": "bool(false)", "c": "int(10)", "d": "string(10)" },
+    "respuesta": "a"
+  },
+  {
+    "reino": "Mazmorra de la Base de Datos",
+    "titulo": "El Guardián de las Tablas",
+    "pregunta": "¿Qué función se utiliza para establecer una conexión con MySQL en PHP?",
+    "opciones": { "a": "mysql_connect()", "b": "mysqli_connect()", "c": "connect_mysql()", "d": "db_connect()" },
+    "respuesta": "b"
+  },
+  {
+    "reino": "Mazmorra de la Base de Datos",
+    "titulo": "El Portal de Redirección",
+    "pregunta": "¿Qué función se utiliza para redirigir al usuario a otra página?",
+    "opciones": { "a": "redirect()", "b": "header(\"Location: destino.php\")", "c": "move(\"destino.php\")", "d": "location.href = \"destino.php\"" },
+    "respuesta": "b"
+  },
+  {
+    "reino": "Mazmorra de la Base de Datos",
+    "titulo": "El Doble del Archivo",
+    "pregunta": "¿Cuál es la diferencia entre include y include_once?",
+    "opciones": { "a": "include_once verifica si el archivo ya fue incluido", "b": "include_once es más rápido", "c": "include solo funciona en HTML", "d": "No hay diferencia" },
+    "respuesta": "a"
+  },
+  {
+    "reino": "Mazmorra de la Base de Datos",
+    "titulo": "El Código Perdido",
+    "pregunta": "¿Cuál es la diferencia principal entre require y include en PHP?",
+    "opciones": { "a": "require detiene la ejecución si falla, include no", "b": "include es más rápido que require", "c": "Ambas son equivalentes", "d": "require solo funciona en archivos HTML" },
+    "respuesta": "a"
+  },
+  {
+    "reino": "Mazmorra de la Base de Datos",
+    "titulo": "El Cofre de la Conexión",
+    "pregunta": "¿Qué función permite escapar caracteres especiales en una cadena para usarla en una consulta SQL?",
+    "opciones": { "a": "htmlspecialchars()", "b": "mysqli_escape_string()", "c": "addslashes()", "d": "mysqli_real_escape_string()" },
+    "respuesta": "d"
+  },
+  {
+  "reino": "Templo de las Sesiones",
+  "titulo": "El Cronista del Estado",
+  "pregunta": "¿Qué función permite iniciar una sesión en PHP?",
+  "opciones": {
+    "a": "session_start()",
+    "b": "start_session()",
+    "c": "begin_session()",
+    "d": "open_session()"
+  },
+  "respuesta": "a"
+  },
+  {
+  "reino": "Templo de las Sesiones",
+  "titulo": "El Ritual del Inicio",
+  "pregunta": "¿Qué función permite iniciar una sesión en PHP?",
+  "opciones": {
+    "a": "session_start()",
+    "b": "start_session()",
+    "c": "begin_session()",
+    "d": "open_session()"
+  },
+  "respuesta": "a"
+},
+{
+  "reino": "Templo de las Sesiones",
+  "titulo": "El Sello del Usuario",
+  "pregunta": "¿Qué significa el siguiente fragmento: $_SESSION['usuario'] = \"Juan\";",
+  "opciones": {
+    "a": "Se crea una cookie",
+    "b": "Se almacena un valor en la sesión",
+    "c": "Se imprime el nombre del usuario",
+    "d": "Se borra la sesión"
+  },
+  "respuesta": "b"
+},
+{
+  "reino": "Templo de las Sesiones",
+  "titulo": "El Guardián de la Clase",
+  "pregunta": "¿Cuál es la forma correcta de declarar una clase en PHP?",
+  "opciones": {
+    "a": "class MiClase {}",
+    "b": "MiClase = class {}",
+    "c": "define class MiClase {}",
+    "d": "new class MiClase {}"
+  },
+  "respuesta": "a"
+},
+{
+  "reino": "Templo de las Sesiones",
+  "titulo": "El Portal de la Persistencia",
+  "pregunta": "¿Cuál es el propósito de session_start() en PHP?",
+  "opciones": {
+    "a": "Finalizar una sesión",
+    "b": "Iniciar el uso de variables de sesión",
+    "c": "Crear cookies",
+    "d": "Conectar a la base de datos"
+  },
+  "respuesta": "b"
+}
+]
